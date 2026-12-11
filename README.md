@@ -13,7 +13,7 @@ A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or 
 ### RECOMMENDED - Claude.ai (browser)
 
 1. Download this repo as a ZIP
-2. Go to **claude.ai → Sidebar → Customize → Skills → Upload a Skill**
+2. Go to **claude.ai → Sidebar → Plugins → Skills → Add a skill → Upload the ZIP file **
 
 
 ### OR Clone directly into Claude Code skills directory (Not Suggested)
